@@ -6,9 +6,12 @@ Currently I'm leading the migration of that warehouse to Google Cloud (BigQuery,
 
 The part I like most is making the numbers on a dashboard match what really happened in the database. Data validation, table dependency maps, audits of where pipeline time and cost actually go. Also GA4 and Google Tag Manager, from tracking setup to spotting bot traffic.
 
-Most of my code is private, either because it belongs to an employer or because it's a product. Below is what I build and how, with links to the things that are live.
+Most of my code is private, either because it belongs to an employer or because it's a product. Chilli is the exception: it's open source, so you can read all of it. Below is what I build and how, with links to the things that are live.
 
 ## Things I've built
+
+**Chilli** - a free, open-source knowledge base anyone can host: one button sends whatever is on your phone or browser screen to your own server, and your AI assistant (Claude, Cursor or any MCP client) can search it later. Bring your own model (Anthropic, OpenAI-compatible or local via Ollama) and your own server; no accounts, no hosted version. Built with FastAPI, Postgres with pgvector, plain SQL with no ORM and hybrid full-text and semantic search. Every save is rated 1-10 against your projects, so the right find comes back when you need it.
+https://github.com/pawelmnowak1990-Now4czek/chilli
 
 **TagVitals** - free GA4 and Google Tag Manager audit. You enter a URL and get a score from 0 to 100 with a list of what's broken and how to fix it. Every audit teaches me something about where bad data comes from before it reaches a warehouse.
 https://tagvitals.com
